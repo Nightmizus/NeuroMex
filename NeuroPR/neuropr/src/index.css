@@ -1,0 +1,162 @@
+/* 重置默认样式，去除白边 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #1e1e1e;
+}
+
+/* 隐藏数字输入框的箭头 */
+.no-spinner::-webkit-outer-spin-button,
+.no-spinner::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.no-spinner {
+  -moz-appearance: textfield;
+}
+
+/* 执行按钮的渐变动画 */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 强制隐藏 React Flow 水印 */
+.react-flow__attribution {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+}
+
+/* 优化滚动条样式，使其更像 Pr 原生 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1e1e1e; 
+}
+::-webkit-scrollbar-thumb {
+  background: #444; 
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #555; 
+}
+
+/* 自定义滑动条滑块样式 */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ffffff;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* 增大连接点尺寸，使其更容易对准 */
+/* 连接点样式优化 */
+/* 只修改连接点样式，不影响节点和背景 */
+.react-flow__handle {
+  background: #ccc !important;
+  border: 1px solid #999 !important;
+  opacity: 0.7 !important;
+  width: 10px !important;
+  height: 10px !important;
+  transition: all 0.2s ease-out !important;
+  transform-origin: center center !important;
+  visibility: visible !important;
+  display: block !important;
+}
+
+/* 确保连接点与节点有一定距离 */
+.react-flow__handle-left {
+  left: -15px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+}
+
+.react-flow__handle-right {
+  right: -15px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+}
+
+.react-flow__handle-top {
+  top: -15px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+}
+
+.react-flow__handle-bottom {
+  bottom: -15px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+}
+
+.react-flow__handle:hover {
+  transform: scale(1.5) !important;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 1) !important;
+  opacity: 1 !important;
+  z-index: 1000 !important;
+}
+
+/* 源连接点（输出）- 灰色 */
+.react-flow__handle.source {
+  background: #ccc !important;
+}
+
+/* 目标连接点（输入）- 灰色 */
+.react-flow__handle.target {
+  background: #ccc !important;
+}
+
+/* 连接线样式优化 */
+.react-flow__edge-path {
+  stroke-width: 3 !important;
+}
+
+/* 连接中的虚线样式 */
+.react-flow__connection-line {
+  stroke-width: 3 !important;
+  stroke-dasharray: 5 5 !important;
+  animation: dash 0.5s linear infinite !important;
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: -10 !important;
+  }
+}
+
+/* 连接指示器样式优化 */
+.react-flow__connection-line {
+  stroke-width: 2 !important;
+  stroke: #00d8ff !important;
+}
+
+/* 连接线箭头 */
+.react-flow__arrow {
+  fill: #777 !important;
+}

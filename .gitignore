@@ -1,0 +1,51 @@
+# Secrets and local configuration
+**/apikeys.json
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.p12
+**/*.pfx
+
+# Python caches and environments
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node/Vite dependencies and builds
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/.vite/
+**/*.local
+
+# NeuroMex runtime state, logs and generated outputs
+**/server_storage/
+**/candidates/
+**/videos/
+**/jobs.db
+**/jobs.db-*
+**/state_*.json
+**/ERROR_*.txt
+**/result.json
+**/result_*.json
+**/final_timeline.json
+**/final_output.*
+**/*.mp4
+**/*.mov
+**/*.mkv
+**/*.avi
+**/test_video/
+**/temp_*
+
+# Tool/editor/system files
+*.log
+*.tmp
+*.temp
+*.swp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
